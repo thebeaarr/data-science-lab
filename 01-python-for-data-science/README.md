@@ -44,7 +44,8 @@ The objective is to develop practical Python skills and understand how to collec
 ├── module-00/
 ├── module-01/
 ├── module-02/
-└── ...
+├── module-03/
+└── module-04/
 ```
 
 ## Progress
