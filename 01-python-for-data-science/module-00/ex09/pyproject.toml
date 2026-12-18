@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ft_package"
+version = "0.0.1"
+readme = "README.md"
+requires-python = ">=3.10"
+description = "this is an ft_package"
+authors = [
+    {name = "mlakhdar"},
+    { email = "mlakhdar@student.1337.ma"}
+]
+license = "MIT"
+license-files = ["LICENSE"]
+
+[tool.setuptools]
+packages = ["ft_package"]
+package-dir = {"" = "src"}
+
+
+
+[project.urls]
+Homepage = "lakhdar.me"
+
+
+
