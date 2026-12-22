@@ -1,9 +1,9 @@
 import pandas as pd
 
 
-def load(path : str) -> pd.DataFrame :
-    try :
-        assert isinstance(path , str) , "path must be string"
+def load(path: str) -> pd.DataFrame:
+    try:
+        assert isinstance(path, str), "path must be string"
         assert path.endswith(".csv")
         df = pd.read_csv(path)
         return df
