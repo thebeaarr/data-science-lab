@@ -8,3 +8,9 @@ venv/
 
 # LibreOffice lock files
 .~lock.*#
+
+
+# Personal test files (not part of the turn-in)
+test.py
+tester.py
+.tryout*
