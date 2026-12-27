@@ -14,3 +14,8 @@ venv/
 test.py
 tester.py
 .tryout*
+
+# Piscine datasets (too large for git)
+02-piscine-data-science/**/subject/
+02-piscine-data-science/**/subject.zip
+*.csv
