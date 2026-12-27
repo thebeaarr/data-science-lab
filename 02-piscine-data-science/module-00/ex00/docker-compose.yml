@@ -1,0 +1,24 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: piscineds_db
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "5432:5432"
+    volumes:
+      - piscineds_data:/var/lib/posgresql/data
+    networks:
+      - piscineds_net
+    healthcheck:
+      test: ["CMD-SHELL" , "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  piscineds_data:
+
+networks:
+  piscineds_net:
